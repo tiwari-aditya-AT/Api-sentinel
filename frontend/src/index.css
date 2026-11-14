@@ -1,0 +1,169 @@
+/* --------------------------------------------------------------------------
+   Design tokens — Swiss (day) and Swiss Night (dark)
+   -------------------------------------------------------------------------- */
+
+:root,
+:root[data-theme="light"] {
+  --bg: #ffffff;
+  --bg-deep: #f3f3f1;
+  --bg-sidebar: #ffffff;
+  --bg-elevated: #f7f7f5;
+  --panel: #ffffff;
+  --panel-2: #f7f7f5;
+  --sand: #ededeb;
+
+  --ink: #101010;
+  --ink-dim: #2b2b2b;
+  --muted: #6c6c6c;
+  --faint: #767674;
+
+  --line: #dededb;
+  --line-strong: #101010;
+
+  /* "Healthy" is ink in Swiss; only failures earn the red. */
+  --green: #101010;
+  --green-strong: #101010;
+  --green-soft: rgba(16, 16, 16, 0.06);
+  --red: #d0021b;
+  --red-soft: rgba(208, 2, 27, 0.07);
+  --amber: #8a5a00;
+  --amber-soft: rgba(138, 90, 0, 0.08);
+  --blue: #1740c4;
+  --blue-soft: rgba(23, 64, 196, 0.07);
+  --purple: #4b3fa7;
+  --purple-soft: rgba(75, 63, 167, 0.07);
+
+  --heat-up: #161616;
+  --heat-alert: #a8a8a6;
+  --heat-down: #d0021b;
+  --heat-empty: #ededeb;
+
+  --shadow-1: none;
+  --shadow-2: none;
+  --shadow-3: none;
+
+  --font-sans: "Helvetica Neue", Helvetica, Arial, "Segoe UI", system-ui,
+    sans-serif;
+  --font-serif: "Helvetica Neue", Helvetica, Arial, "Segoe UI", system-ui,
+    sans-serif;
+  --font-mono: "SFMono-Regular", ui-monospace, "Cascadia Mono", Consolas,
+    monospace;
+
+  font: 14px/1.5 var(--font-sans);
+  color: var(--ink);
+  background-color: var(--bg);
+  color-scheme: light;
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+}
+
+:root[data-theme="dark"] {
+  --bg: #0a0a0a;
+  --bg-deep: #050505;
+  --bg-sidebar: #0a0a0a;
+  --bg-elevated: #121212;
+  --panel: #0a0a0a;
+  --panel-2: #141414;
+  --sand: #1c1c1c;
+
+  --ink: #f4f4f2;
+  --ink-dim: #d8d8d4;
+  --muted: #9a9a97;
+  --faint: #77777a;
+
+  --line: #262626;
+  --line-strong: #f4f4f2;
+
+  --green: #f4f4f2;
+  --green-strong: #ffffff;
+  --green-soft: rgba(244, 244, 242, 0.08);
+  --red: #ff4438;
+  --red-soft: rgba(255, 68, 56, 0.1);
+  --amber: #e0b25a;
+  --amber-soft: rgba(224, 178, 90, 0.1);
+  --blue: #8fa8ff;
+  --blue-soft: rgba(143, 168, 255, 0.1);
+  --purple: #b7a8ff;
+  --purple-soft: rgba(183, 168, 255, 0.1);
+
+  --heat-up: #f4f4f2;
+  --heat-alert: #8a8a88;
+  --heat-down: #ff4438;
+  --heat-empty: #202020;
+
+  --shadow-1: none;
+  --shadow-2: none;
+  --shadow-3: none;
+
+  color-scheme: dark;
+}
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+html,
+body,
+#root {
+  min-height: 100%;
+}
+
+body {
+  margin: 0;
+  min-width: 320px;
+  background-color: var(--bg);
+  color: var(--ink);
+  transition:
+    background-color 0.25s ease,
+    color 0.25s ease;
+}
+
+h1,
+h2,
+h3,
+p {
+  margin-top: 0;
+}
+
+button,
+input,
+select,
+textarea {
+  font: inherit;
+}
+
+button {
+  -webkit-tap-highlight-color: transparent;
+}
+
+a {
+  color: inherit;
+}
+
+:focus-visible {
+  outline: 2px solid var(--red);
+  outline-offset: 2px;
+}
+
+::selection {
+  color: var(--bg);
+  background: var(--ink);
+}
+
+::-webkit-scrollbar {
+  width: 10px;
+  height: 10px;
+}
+
+::-webkit-scrollbar-track {
+  background: transparent;
+}
+
+::-webkit-scrollbar-thumb {
+  background: var(--line);
+  border-radius: 0;
+  border: 2px solid var(--bg);
+}
